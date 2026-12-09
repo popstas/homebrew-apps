@@ -2,8 +2,8 @@ cask "ccfzf-picker" do
   # Версию и sha256 правит работа `update-homebrew` в
   # .github/workflows/release.yml репозитория popstas/ccfzf-picker — sed'ом по
   # этим двум строкам. Правки руками переживут ровно до следующего релиза.
-  version "0.27.0"
-  sha256 "ff76b8a82a03144347cbe899d31bf8471a19e3fcb5c6363b2060efcba045e5eb"
+  version "0.30.0"
+  sha256 "50c6a87965ee82219b1e8d35438b8c3f4516c53e096c51a30209aa99e22d2372"
 
   url "https://github.com/popstas/ccfzf-picker/releases/download/v#{version}/ccfzf-picker-macos-arm64-#{version}.zip"
   name "ccfzf-picker"
