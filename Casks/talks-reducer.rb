@@ -1,6 +1,6 @@
 cask "talks-reducer" do
-  version "1.10.3"
-  sha256 "c8fc1636297ae20f5e16853760592c4d5876e297dbe13ff58af6d9f0255f7d45"
+  version "1.10.4"
+  sha256 "fad774a41cc24a98c9256ce321431159f5a14b7e6af3d4604a46defbc10ded0a"
 
   url "https://github.com/popstas/talks-reducer/releases/download/v#{version}/talks-reducer-macos.app-#{version}.zip"
   name "Talks Reducer"
